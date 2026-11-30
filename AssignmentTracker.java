@@ -10,8 +10,8 @@ public class AssignmentTracker {
             System.out.println("2. View assignment");
             System.out.println("3. Mark assignment");
             System.out.println("4. Exit");
-
-            String choice = scanner.nextLine();
+           
+            String choice = scanner.nextLine().trim();
 
             if (choice.equals("4")) {
                 System.out.println("Bye");
@@ -70,6 +70,7 @@ public class AssignmentTracker {
                 System.out.println("Marked as completed.");
                 continue;
             }
+            System.out.println("Invalid option. Enter a number from 1 to 4.");
         }
     }
     
