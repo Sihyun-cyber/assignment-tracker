@@ -44,6 +44,32 @@ public class AssignmentTracker {
                 }
                 continue;
             }
+            if (choice.equals("3")) {
+                if (assignments.isEmpty()) {
+                    System.out.println("No assignments yet.");
+                    continue;
+                }
+
+                System.out.print("Assignment number: ");
+                int number;
+
+                try {
+                    number = Integer.parseInt(scanner.nextLine().trim());
+                } catch (NumberFormatException e) {
+                    System.out.println("Invalid assignment number.");
+                    continue;
+                }
+
+                if (number < 1 || number > assignments.size()) {
+                    System.out.println("Invalid assignment number.");
+                    continue;
+                }
+
+                Assignment assignment = assignments.get(number - 1);
+                assignment.markCompleted();
+                System.out.println("Marked as completed.");
+                continue;
+            }
         }
     }
     
