@@ -1,3 +1,5 @@
+import java.time.LocalDate;
+import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -24,7 +26,24 @@ public class AssignmentTracker {
                     System.out.println("Assignment name cannot be blank.");
                     continue;
                 }
-                assignments.add(new Assignment(name));
+                LocalDate dueDate;
+                while (true) {
+                    System.out.print("Due date (YYYY-MM-DD): ");
+                    String dateText = scanner.nextLine().trim();
+
+                    if (!dateText.matches("[0-9]{4}-[0-9]{2}-[0-9]{2}")) {
+                        System.out.println("Use the YYYY-MM-DD format.");
+                        continue;
+                    }
+
+                    try {
+                        dueDate = LocalDate.parse(dateText);
+                        break;
+                    } catch (DateTimeParseException e) {
+                        System.out.println("Enter a valid date.");
+                    }
+                }
+                assignments.add(new Assignment(name, dueDate));
                 System.out.println("Assignments saved: " + assignments.size());
                 continue;
             }
@@ -40,7 +59,7 @@ public class AssignmentTracker {
                     if (assignment.isCompleted()) {
                         status = "Completed";
                     }
-                    System.out.println((i + 1) + ". " + assignment.getName() + " [" + status + "]");
+                    System.out.println((i + 1) + ". " + assignment.getName() + " [Due: " + assignment.getDueDate() + "] [" + status + "]");
                 }
                 continue;
             }
