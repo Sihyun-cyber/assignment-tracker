@@ -58,4 +58,4 @@ See the [Eisenhower Matrix](EISENHOWER_MATRIX.md) for project priorities.
 
 ## Demo
 
-Demo video pending.
+[Watch the video walkthrough](https://youtu.be/O7XAuU0L9rU)
