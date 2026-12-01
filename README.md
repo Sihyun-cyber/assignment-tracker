@@ -54,6 +54,8 @@ again to see the updated status.
 - [x] Add and validate due dates after the basic menu is working
 - [ ] Save assignments to a file so they persist between runs
 
+See the [Eisenhower Matrix](EISENHOWER_MATRIX.md) for project priorities.
+
 ## Demo
 
 Demo video pending.
