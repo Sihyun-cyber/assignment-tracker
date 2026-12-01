@@ -18,6 +18,8 @@ assignments, and `LocalDate` to read and validate due dates. Assignments are
 stored in memory and are cleared when you close the program. The app uses
 Java's standard library and requires no external data sources.
 
+![Assignment Tracker system flowchart](Assignment%20Tracker%20System%20Flowchart.drawio.png)
+
 ## Setup and Run
 
 Install Git and a Java JDK. The program was tested with JDK 25. Run these
